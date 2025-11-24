@@ -1,0 +1,282 @@
+/* NAVBAR */
+.navbar{
+  background: #0D3D3A;
+color: white;
+}
+
+.logo {
+  width: 35px;
+}
+
+/* HERO SECTION */
+.hero-section {
+  background: #0D3D3A;
+  color: white;
+  height: 80vh;
+  position: relative;
+//   overflow: hidden;
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  display: flex;
+  align-items: center;   /* هنا السحر */
+}
+
+
+.hero-data{
+//   max-height: 300px!important;
+
+}
+
+
+.overlay {
+  background: #0D3D3A;
+
+  background: url("../../../assets/pattern.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0.1;
+  position: absolute;
+  inset: 0;
+}
+
+.hero-text h1 {
+  font-size: 45px;
+  font-weight: 700;
+}
+
+.hero-text p {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.8;
+  opacity: 0.9;
+}
+
+.hero-img {
+  width: 480px;
+  height: 80vh;
+  z-index: 10;
+}
+
+
+
+.hero-section {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-img {
+  position: relative;
+  z-index: 1; /* أو 0 لو عايزة الصورة أعمق */
+}
+
+
+
+/* FEATURES SECTION */
+.features-section {
+  margin-top: -50px;
+  padding-bottom: 60px;
+  position: relative;
+  z-index: 5;
+
+}
+
+.feature-box {
+  background: #fff;
+  border-radius: 15px;
+  transition: 0.3s;
+  transform: translateY(-1px);
+}
+
+// .feature-box:hover {
+// }
+
+.icon-box {
+  width: 45px;
+  height: 45px;
+  background: #ff8c2a;
+  border-radius: 10px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+}
+
+
+
+
+
+
+
+
+// .services-section .service-box {
+//   transition: 0.3s;
+//   background: #fff;
+// }
+
+// .services-section .service-box:hover {
+//   transform: translateY(-8px);
+// }
+
+// .service-img {
+//   width: 80px;
+// }
+
+
+
+
+
+
+// .why-icon {
+//   font-size: 45px;
+//   color: #ff8c2a;
+// }
+
+
+
+
+.partner-logo {
+  height: 28px;
+  opacity: .7;
+}
+
+
+
+
+
+
+
+
+
+
+.commit-box {
+  position: relative;
+  height: 400px;
+}
+
+/* الصورة الكبيرة */
+.main-img {
+  width: 10%;
+  border-radius: 15px;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%) rotate(-3deg);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* الصور الصغيرة */
+.small-img {
+  width: 200px!important;
+  height: 50%;
+  border-radius: 12px;
+  position: absolute;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* الصورة اليسار */
+.img-one {
+  bottom: -30px;
+  left: 10%;
+  transform: rotate(-7deg);
+}
+
+/* الصورة اليمين */
+.img-two {
+  bottom: -30px;
+  right: 10%;
+  transform: rotate(5deg);
+}
+
+
+
+
+
+
+
+
+
+.commit-section {
+  background: #0d3d3a;
+  border-radius: 20px;
+}
+.commit-img {
+  width: 80%;
+  border-radius: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.service-box {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.service-box img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.service-box h5 {
+  padding: 12px;
+  font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.testimonials-box {
+  background: #0d3d3a;
+  border-radius: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.cta-section {
+  background: #ff8c2a;
+}

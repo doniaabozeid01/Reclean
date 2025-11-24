@@ -1,0 +1,176 @@
+<div class="home-container">
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero-section">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">ري كلين</h1>
+      <h2 class="hero-subtitle">RE CLEAN</h2>
+      <p class="cta-text">احجزي عاملتك الآن<br />01019725688</p>
+      <button class="hero-btn">اتصلي الآن</button>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section class="about-section py-5">
+    <div class="container">
+      <div class="about-card d-flex flex-column flex-lg-row align-items-center">
+        <div class="about-text mb-4 mb-lg-0">
+          <h2 class="about-title mb-3">من نحن</h2>
+          <p class="about-desc">
+            نحن شركة متخصصة في توفير عاملات نظافة منزلية مدربة من مختلف الجنسيات
+            (فلبينية – أرجنتينية – مغربية – مصرية وغيرها). نهتم بتقديم مستوى
+            راقٍ من الخدمة بجودة عالية والتزام كامل بالمواعيد.
+          </p>
+
+          <p class="about-desc">
+            جميع العاملات لدينا يمتلكن خبرة واسعة في التنظيف، العناية بالمنزل،
+            الترتيب، وتقديم خدمة احترافية تضمن لكِ الراحة وبيئة منزلية نظيفة
+            ومريحة.
+          </p>
+
+          <button class="more-btn mt-3">اعرفي أكثر</button>
+        </div>
+
+        <div class="about-img ms-lg-4">
+          <img
+            src="../../../assets/1.jpg"
+            alt="cleaning"
+            class="img-fluid rounded shadow"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES SECTION ================= -->
+  <section class="services-section py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">خدمات ري كلين</h2>
+      <div class="services-grid">
+        <div class="service-card" #serviceCard *ngFor="let service of services">
+          <img [src]="service.img" alt="" />
+          <h3>{{ service.title }}</h3>
+          <p>{{ service.desc }}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="testimonials-section py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">آراء عملائنا الكرام</h2>
+
+      <div class="testimonials-slider" id="tSlider">
+        <div class="testimonial-card">
+          <p>"خدمة ممتازة واستجابة سريعة جداً…"</p>
+          <h4>عميل سعيد</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"تنظيف رائع والمفروشات بقت جديدة فعلاً…"</p>
+          <h4>مروة علي</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"تعامل محترم جداً وأسعار مناسبة…"</p>
+          <h4>أحمد سمير</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"خدمة دقيقة جداً والنتيجة فوق المتوقع."</p>
+          <h4>سارة محمد</h4>
+        </div>
+        <div class="testimonial-card">
+          <p>"فريق محترم ومواعيد دقيقة. أنصح بالتجربة!"</p>
+          <h4>يوسف خالد</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRICING / CONTACT ================= -->
+  <section class="pricing-section py-5">
+    <div class="container">
+      <h2 class="section-title mb-5">لماذا تختار ري كلين؟</h2>
+
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <i class="fa-solid fa-star"></i>
+          <p>عاملات محترفات ومدربات</p>
+        </div>
+
+        <div class="benefit-card">
+          <i class="fa-solid fa-broom"></i>
+          <p>اختيار من عدة جنسيات</p>
+        </div>
+
+        <div class="benefit-card">
+          <i class="fa-solid fa-users"></i>
+          <p>مرونة في المواعيد</p>
+        </div>
+
+        <div class="benefit-card">
+          <i class="fa-solid fa-check-circle"></i>
+          <p>خدمات يومية أو شهرية</p>
+        </div>
+
+        <div class="benefit-card">
+          <i class="fa-solid fa-tags"></i>
+          <p>أسعار مناسبة وباقات متنوعة</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL SECTION ================= -->
+  <footer class="footer-section py-5">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- عن الشركة -->
+        <div class="footer-box">
+          <h4>عن ري كلين</h4>
+          <p>
+            نوفر أفضل عاملات النظافة المنزلية بجنسيات متعددة، بخبرة والتزام
+            واحترافية. هدفنا راحتك وتوفير بيئة نظيفة في منزلك طوال الوقت.
+          </p>
+
+        </div>
+
+        <!-- روابط سريعة -->
+        <div class="footer-box">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="#">الرئيسية</a></li>
+            <li><a href="#">خدماتنا</a></li>
+            <li><a href="#">من نحن</a></li>
+            <li><a href="#">اتصل بنا</a></li>
+          </ul>
+        </div>
+
+        <!-- تواصل معنا -->
+        <div class="footer-box">
+          <h4>تواصل معنا</h4>
+          <p>📞 الهاتف: 01019725688</p>
+          <p>✉ البريد الإلكتروني: info@reclean.com</p>
+          <p>🏠 العنوان: القاهرة، مصر</p>
+          <div class="social-icons mt-2">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="footer-box">
+          <h4>جاهز للتواصل؟</h4>
+
+          <p>تواصلي معنا الآن واحجزي عاملة النظافة المناسبة لك!</p>
+          <button class="final-btn mt-2">احجزي الآن</button>
+        </div>
+      </div>
+
+      <div class="footer-bottom mt-4 text-center">
+        <p>© 2025 ري كلين. جميع الحقوق محفوظة.</p>
+      </div>
+    </div>
+  </footer>
+</div>
